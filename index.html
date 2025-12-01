@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manish Chaudhary - Hacker Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div class="content">
+
+<header>
+    <div class="container">
+        <img src="your-photo.jpg" alt="Manish Chaudhary" class="profile-img">
+        <h1><span class="green">&lt;</span> MANISH CHAUDHARY <span class="green">/&gt;</span></h1>
+        <p class="subtitle">Coder • Web Developer • Tech Explorer</p>
+    </div>
+</header>
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">> About Me</h2>
+        <p class="text">
+           Hello! I’m Manish Chaudhary, a passionate coder, aspiring web developer, and technology enthusiast.
+            I enjoy transforming ideas into functional and visually appealing digital experiences.
+            I work with modern web technologies including HTML, CSS, JavaScript, and Python.
+
+
+            I am deeply interested in problem-solving, user-experience design, and building efficient, scalable applications.
+             My goal is to continuously expand my skills, explore emerging technologies, and contribute to meaningful tech projects.
+
+           
+             I believe in writing clean, optimized code and creating solutions that make life easier for people.
+              Whether it’s front-end design or backend logic, I love learning new tools and improving every day.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2 class="section-title">> Skills</h2>
+        <div class="skills-list">
+            <div class="skill">Creativity</div>
+            <div class="skill">AI</div>
+            <div class="skill">Machine Learning</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Python</div>
+            <div class="skill">Cyber Security</div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2 class="section-title">> Projects</h2>
+        <div class="projects-list">
+            <div class="project">Portfolio Website</div>
+            <div class="project">College Notes Website</div>
+            <div class="project">To-Do App</div>
+            <div class="project">Chatbot Project</div>
+            <div class="project">Face Detection System</div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">> Contact Me</h2>
+        <p class="text">Thank you for visiting my portfolio!
+            I truly appreciate your time. If you have any questions or need help with anything,
+            feel free to contact me anytime. I am always available to assist you.
+            You can contact me using the email or social media links below:</p>
+
+        <div class="contact-info">
+            <p><i class="fa-solid fa-envelope"></i> Email:
+                <a href="mailto:manuchy342@gmail.com">manuchy342@gmail.com</a>
+            </p>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/16eFTbDu1D/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/mighty_mannu_?igsh=OTZqeXNkZTlmZzE0" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://github.com/Manish342-bot" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+        <p class="text">Or send me a message directly:</p>
+
+        <form class="contact-form" id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="email-btn">Send Message</button>
+        </form>
+
+        <!-- Popup Box (THIS WAS MISSING) -->
+        <div id="popup" class="popup"></div>
+
+    </div>
+</section>
+
+</div>
+
+<script src="matrix.js"></script>
+
+<!-- Popup Script -->
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const popup = document.getElementById("popup");
+    popup.innerHTML = "Thank you! Your message has been sent.";
+    popup.style.display = "block";
+
+    setTimeout(() => {
+        popup.style.display = "none";
+    }, 3000);
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
+
+
+
+

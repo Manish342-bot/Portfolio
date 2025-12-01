@@ -1,0 +1,208 @@
+/* General Hacker Style */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Consolas, "Courier New", monospace;
+    background: black;
+    color: #00ff88;
+    overflow-x: hidden;
+}
+
+canvas#matrix {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* Content Wrapper to stay above canvas */
+.content {
+    position: relative;
+    z-index: 10;
+}
+
+/* Header */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.green { color: #00ff88; }
+
+header {
+    background: rgba(0,0,0,0.7);
+    padding: 60px 0;
+    border-bottom: 2px solid #00ff88;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid #00ff88;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px #00ff88;
+}
+
+h1 { margin-top: 20px; font-size: 40px; }
+.subtitle { color: #00ffaa; font-size: 18px; margin-top: 5px; }
+
+/* Sections */
+.section-title {
+    font-size: 28px;
+    color: #00ff88;
+    border-left: 3px solid #00ff88;
+    padding-left: 10px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.text { color: #b6ffe0; font-size: 18px; line-height: 1.6; }
+
+/* Skills */
+.skills-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; }
+.skill {
+    padding: 12px 25px;
+    border: 1px solid #00ff88;
+    border-radius: 5px;
+    background: #111;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.skill:hover { background: #00ff88; color: #000; transform: scale(1.1); }
+
+/* Projects */
+.projects-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+.project {
+    background: #111;
+    padding: 30px 40px;
+    border: 1px solid #00ff88;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.project:hover {
+    background: #00ff88;
+    color: #000;
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 0 20px #00ff88;
+}
+
+/* Contact Form Styling */
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+    display: block;         /* Ensures vertical stacking */
+    width: 100%;
+    max-width: 500px;       /* Prevent too wide on large screens */
+    margin: 10px auto;      /* Centered with spacing */
+    padding: 12px 15px;
+    border: 2px solid #4CAF50; /* Green border */
+    border-radius: 8px;     /* Rounded corners */
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: all 0.3s ease; /* Smooth hover transition */
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #00ff00; /* Brighter green on focus */
+    outline: none;
+}
+
+.contact-form button {
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.contact-form button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* Email link styled as button */
+.contact-info p a {
+    padding: 5px 10px;
+    border: 1px solid #4CAF50;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-info p a:hover {
+    background-color: #4CAF50;
+    color: #000;
+    transform: scale(1.1);
+}
+
+/* Social Media & Email Hover Effect */
+.contact-info a {
+    color: #ffffff; /* default white */
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Social icons styling and hover effect */
+.social-links a {
+    font-size: 28px;
+    margin-right: 15px;
+    padding: 8px;
+    border-radius: 50%;
+    border: 2px solid #4CAF50;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: #4CAF50;
+    color: #000;
+    transform: scale(1.3);
+}
+
+/* Popup box */
+.popup {
+    display: none;
+    background: #00ff00;
+    color: black;
+    padding: 15px;
+    margin-top: 15px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Popup animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+/* Fade in and fade out animation */
+@keyframes fadeInOut {
+    0% { opacity: 0; transform: translateY(20px); }
+    10% { opacity: 1; transform: translateY(0); }
+    90% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(20px); }
+}
+
+/* Footer */
+footer {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    text-align: center;
+    color: #00ff88;
+    margin-top: 40px;
+    border-top: 2px solid #00ff88;
+}
+
